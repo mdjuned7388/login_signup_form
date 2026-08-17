@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login & Signup</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Login Form -->
+        <div class="form-box" id="loginBox">
+
+            <h2>Welcome Back!</h2>
+            <p>Login to your account</p>
+
+            <form id="loginForm">
+
+                <input type="text" id="loginUsername" placeholder="Username">
+
+                <input type="password" id="loginPassword" placeholder="Password">
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <p class="switch">
+                Don't have an account?
+                <a href="#" id="showSignup">Sign Up</a>
+            </p>
+
+        </div>
+
+
+        <!-- Signup Form -->
+        <div class="form-box" id="signupBox">
+
+            <h2>Create Account</h2>
+            <p>Sign up to get started</p>
+
+            <form id="signupForm">
+
+                <input type="text" id="name" placeholder="Full Name">
+
+                <input type="email" id="email" placeholder="Email">
+
+                <input type="text" id="signupUsername" placeholder="Username">
+
+                <input type="password" id="signupPassword" placeholder="Password">
+
+                <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+                <button type="submit">Sign Up</button>
+
+            </form>
+
+            <p class="switch">
+                Already have an account?
+                <a href="#" id="showLogin">Login</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
